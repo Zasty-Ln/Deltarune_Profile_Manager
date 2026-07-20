@@ -1,0 +1,13 @@
+# Logs
+Logs/
+
+# Backups
+Backups/
+
+# PowerShell
+*.psd1.bak
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
